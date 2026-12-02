@@ -160,6 +160,7 @@ Experiment and Data
 |CVPR 2024|     [SmartEdit: Exploring Complex Instruction-based Image Editing with Multimodal Large Language Models](https://arxiv.org/abs/2312.06739) |  instruction  | [Code](https://github.com/TencentARC/SmartEdit)|
 |CVPR 2024 | [Referring Image Editing: Object-level Image Editing via Referring Expressions](https://openaccess.thecvf.com/content/CVPR2024/html/Liu_Referring_Image_Editing_Object-level_Image_Editing_via_Referring_Expressions_CVPR_2024_paper.html)  |  instruction  | [Code]()|
 |Arxiv 2024 | [EditWorld: Simulating World Dynamics for Instruction-Following Image Editing](https://arxiv.org/abs/2405.14785)  |  instruction  | [Code](https://github.com/YangLing0818/EditWorld)|
+|Arxiv 2026 | [IrisMix: Compositional Makeup Transfer and Editing with Layered Diffusion](https://arxiv.org/abs/2611.35956) |  image  | [Code](https://github.com/ming053l/IrisMix)|
 <br>
 
 ## Attribute Manipulation:
